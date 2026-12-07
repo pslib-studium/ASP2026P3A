@@ -1,0 +1,6 @@
+@ASP04API_HostAddress = http://localhost:5253
+
+GET {{ASP04API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
