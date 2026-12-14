@@ -1,4 +1,4 @@
-using ASP04API;
+using ASP04API.Data;
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
 

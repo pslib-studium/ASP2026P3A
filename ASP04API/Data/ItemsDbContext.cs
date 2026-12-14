@@ -1,6 +1,7 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using ASP04API.Models;
+using Microsoft.EntityFrameworkCore;
 
-namespace ASP04API
+namespace ASP04API.Data
 {
     public class ItemsDbContext: DbContext
     {
